@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.5",
-  "build_number": 6,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk",
-  "sha256": "f6375e1cfce3e471ffbe07396ec6c651fa2a53d400b89c076d99cfb8e1a3f7cc",
-  "size_bytes": 142246931,
+  "version": "1.0.6",
+  "build_number": 7,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk",
+  "sha256": "f46adba4d2f50d679e195b846e548779579445327143b0ca7c1c69de81969cd0",
+  "size_bytes": 99302060,
   "notes": {
-    "en": "Selom 1.0.5: Call icons with tap-to-call, media thumbnails, group avatar upload, call screens match design deck, deleted messages hidden.",
-    "am": "ሴሎም 1.0.5፡ የጥሪ አዶኖች ከመደውል ጋር፣ የሚዲያ ምስሎች፣ የቡድን ፎቶ ማስገባት፣ የጥሪ ማያ ገጾች ከዲዛይን ጋር፣ የተሰረዙ መልእክቶች ተደብቀዋል።"
+    "en": "Selom 1.0.6: In-app update install fixed, plus Q&A attachments, room options, rich composer, and call/chat polish.",
+    "am": "ሴሎም 1.0.6፡ በመተግበሪያው ውስጥ የማዘመን ጭነት ተስተካክሏል፣ ከዚህ በተጨማሪ የጥያቄና መልስ አባሪዎች፣ የክፍል አማራጮች፣ የበለጸገ መልዕክት ማቀናበሪያ እና የጥሪ/ውይይት ማሻሻያዎች።"
   }
 }
