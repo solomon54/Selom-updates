@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selom — a private, invite-only family messenger for Android. Download the latest release and browse the full version history.">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="shortcut icon" href="logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <title>Selom — Private Family Messenger</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+    :root {
+      --bg: #0a0c10;
+      --bg-soft: #101318;
+      --surface: #141821;
+      --surface-2: #181d27;
+      --ink: #f3efe8;
+      --ink-muted: #b8b2a7;
+      --ink-dim: #7f7a72;
+      --line: #262b35;
+      --line-soft: #1d222b;
+      --gold: #c8a96a;
+      --gold-soft: #e3c98a;
+      --gold-pale: rgba(200,169,106,0.12);
+      --green: #6fa37a;
+      --radius: 4px;
+      --max: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 900px 500px at 50% -10%, rgba(200,169,106,0.08), transparent 70%),
+        linear-gradient(180deg, #0d1016 0%, var(--bg) 40%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: var(--gold-soft); text-decoration: none; }
+    a:hover { color: var(--ink); }
+    p, h1, h2, h3 { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    button { font: inherit; color: inherit; background: none; border: none; padding: 0; cursor: pointer; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0; padding: 12px 16px;
+      background: var(--ink); color: var(--bg); z-index: 100; font-weight: 600;
+    }
+    .skip-link:focus { left: 12px; top: 12px; }
+
+    .wrap { position: relative; z-index: 1; max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+
+    /* Masthead */
+    .masthead {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .masthead-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 14px; color: var(--ink);
+    }
+    .brand:hover { color: var(--ink); }
+    .brand-mark {
+      width: 38px; height: 38px; object-fit: contain;
+    }
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      font-size: 1.7rem; font-weight: 600; letter-spacing: 0.01em; line-height: 1;
+    }
+    .masthead-note {
+      font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-dim);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 88px 0 72px;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 16px;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 28px;
+    }
+    .eyebrow::before {
+      content: ''; width: 32px; height: 1px; background: var(--gold);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 56px; align-items: end;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      font-size: clamp(3rem, 6.5vw, 5.4rem);
+      font-weight: 500; line-height: 0.96; letter-spacing: -0.02em;
+      color: var(--ink); margin-bottom: 28px;
+    }
+    h1 .gold { color: var(--gold-soft); font-style: italic; }
+    .hero-lead {
+      font-size: 1.05rem; color: var(--ink-muted); max-width: 600px; line-height: 1.9;
+    }
+    .hero-aside {
+      padding: 32px 0 0 40px;
+      border-left: 1px solid var(--line);
+    }
+    .hero-aside-label {
+      font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-dim);
+      margin-bottom: 14px;
+    }
+    .hero-version {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.6rem; font-weight: 500; color: var(--ink); line-height: 1.1; margin-bottom: 6px;
+    }
+    .hero-version-meta {
+      color: var(--ink-muted); font-size: 0.92rem; margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 14px 24px; font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      border: 1px solid transparent; transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .btn-primary {
+      background: var(--gold); color: #14120e; border-color: var(--gold);
+    }
+    .btn-primary:hover { background: var(--gold-soft); border-color: var(--gold-soft); color: #14120e; }
+    .btn-ghost {
+      background: transparent; color: var(--ink-muted); border-color: var(--line);
+    }
+    .btn-ghost:hover { border-color: var(--ink-dim); color: var(--ink); }
+    .btn-sm { padding: 10px 16px; font-size: 0.74rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .hero-trust {
+      font-size: 0.8rem; color: var(--ink-dim); line-height: 1.8;
+    }
+    .hero-trust span { color: var(--ink-muted); }
+
+    /* Sections */
+    .section { padding: 72px 0; border-bottom: 1px solid var(--line-soft); }
+    .section-head {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 40px;
+      margin-bottom: 44px; align-items: end;
+    }
+    .section-label {
+      font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 14px; display: flex; align-items: center; gap: 16px;
+    }
+    .section-label::before { content: ''; width: 24px; height: 1px; background: var(--gold); }
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.01em;
+    }
+    .section-note { color: var(--ink-muted); font-size: 0.96rem; line-height: 1.85; max-width: 560px; }
+
+    /* Feature grid */
+    .features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+    .feat {
+      padding: 28px 28px 32px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      background: transparent; transition: background-color 0.25s ease;
+    }
+    .feat:hover { background: rgba(255,255,255,0.015); }
+    .feat-mark { width: 18px; height: 1px; background: var(--gold); margin-bottom: 22px; }
+    .feat h3 { font-size: 0.95rem; font-weight: 500; color: var(--ink); margin-bottom: 10px; letter-spacing: 0.01em; }
+    .feat p { font-size: 0.86rem; color: var(--ink-muted); line-height: 1.75; }
+
+    /* Install */
+    .steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+    .step { padding: 28px 24px 0 0; margin-right: 24px; }
+    .step:last-child { margin-right: 0; padding-right: 0; }
+    .step-n {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; color: var(--gold);
+      line-height: 1; margin-bottom: 16px; font-weight: 500;
+    }
+    .step h3 { font-size: 0.9rem; font-weight: 500; margin-bottom: 8px; color: var(--ink); }
+    .step p { font-size: 0.84rem; color: var(--ink-muted); line-height: 1.75; }
+    .note {
+      margin-top: 36px; padding: 20px 24px; border: 1px solid var(--line);
+      background: var(--surface); color: var(--ink-muted); font-size: 0.86rem; line-height: 1.8;
+    }
+    .note strong { color: var(--ink); font-weight: 500; }
+
+    /* Trust */
+    .trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+    .trust-item { padding-top: 20px; border-top: 1px solid var(--line); }
+    .trust-item h3 { font-size: 0.92rem; font-weight: 500; margin-bottom: 10px; color: var(--ink); }
+    .trust-item p { font-size: 0.84rem; color: var(--ink-muted); line-height: 1.75; }
+
+    /* History */
+    .history-list { display: flex; flex-direction: column; gap: 10px; }
+    .release {
+      border: 1px solid var(--line); background: var(--surface);
+      transition: border-color 0.25s ease;
+    }
+    .release:hover { border-color: #343a46; }
+    .release[open] { border-color: #3a3f4a; background: var(--surface-2); }
+    .release-sum {
+      list-style: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      padding: 20px 24px;
+    }
+    .release-sum::-webkit-details-marker { display: none; }
+    .release-left { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .release-version {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.6rem; font-weight: 500;
+      color: var(--ink); line-height: 1;
+    }
+    .release-build {
+      font-size: 0.78rem; letter-spacing: 0.08em; color: var(--ink-dim); text-transform: uppercase;
+    }
+    .pill {
+      display: inline-flex; padding: 5px 10px; font-size: 0.66rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid var(--line);
+    }
+    .pill-latest { color: var(--gold); border-color: rgba(200,169,106,0.35); background: var(--gold-pale); }
+    .release-right { display: flex; align-items: center; gap: 20px; }
+    .release-date { font-size: 0.84rem; color: var(--ink-dim); }
+    .chev {
+      width: 10px; height: 10px; border-right: 1px solid var(--ink-dim); border-bottom: 1px solid var(--ink-dim);
+      transform: rotate(45deg) translateY(-2px); transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+    .release[open] .chev { transform: rotate(-135deg) translateY(-2px); }
+    .release-body { padding: 0 24px 28px; border-top: 1px solid var(--line-soft); margin: 0 0; padding-top: 24px; }
+    .release-desc { color: var(--ink-muted); font-size: 0.92rem; line-height: 1.85; max-width: 820px; margin-bottom: 10px; }
+    .release-desc.am { color: var(--ink-dim); font-size: 0.88rem; margin-bottom: 24px; }
+    .highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 32px; margin-bottom: 24px; }
+    .highlights li { display: flex; gap: 14px; font-size: 0.84rem; line-height: 1.7; }
+    .hl-k { color: var(--ink); font-weight: 500; min-width: 110px; flex-shrink: 0; }
+    .hl-v { color: var(--ink-muted); }
+    .release-meta {
+      display: grid; grid-template-columns: 140px minmax(0,1fr); gap: 10px 20px;
+      padding: 20px 0; border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft);
+      margin-bottom: 22px;
+    }
+    .meta { display: contents; }
+    .meta-k { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); align-self: start; padding-top: 2px; }
+    .meta-v { font-size: 0.85rem; color: var(--ink-muted); min-width: 0; }
+    .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 0.8rem; }
+    .sha { word-break: break-all; line-height: 1.8; }
+    .muted { color: var(--ink-dim); }
+    .release-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+    /* Manifest */
+    .manifest-card {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 32px;
+      padding: 28px 0 0; border-top: 1px solid var(--line);
+    }
+    .manifest-card p { color: var(--ink-muted); font-size: 0.88rem; line-height: 1.85; max-width: 700px; }
+    .manifest-card code {
+      font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 0.8em;
+      color: var(--ink-muted); background: rgba(255,255,255,0.04); padding: 2px 6px;
+    }
+
+    /* Footer */
+    .footer { padding: 40px 0 56px; }
+    .footer-inner {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 32px;
+      padding-top: 28px; border-top: 1px solid var(--line-soft);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .footer-brand img { width: 22px; height: 22px; object-fit: contain; opacity: 0.85; }
+    .footer-brand span {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.25rem; color: var(--ink);
+    }
+    .footer-copy { font-size: 0.8rem; color: var(--ink-dim); line-height: 1.8; max-width: 360px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: flex-end; }
+    .footer-links a { font-size: 0.8rem; color: var(--ink-dim); }
+    .footer-links a:hover { color: var(--ink); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .section-head { grid-template-columns: 1fr; gap: 28px; }
+      .hero-aside { padding: 28px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+      .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .steps { grid-template-columns: 1fr; gap: 28px; }
+      .step { padding: 0; margin: 0; }
+      .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .highlights { grid-template-columns: 1fr; }
+      .manifest-card { flex-direction: column; }
+      .footer-inner { flex-direction: column; }
+      .footer-links { justify-content: flex-start; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 20px; }
+      .hero { padding: 56px 0 48px; }
+      .section { padding: 52px 0; }
+      .features, .trust-grid { grid-template-columns: 1fr; }
+      .release-sum { flex-direction: column; align-items: flex-start; }
+      .release-right { width: 100%; justify-content: space-between; }
+      .release-meta { grid-template-columns: 1fr; gap: 4px; }
+      .meta { display: block; margin-bottom: 10px; }
+      .meta-k { display: block; margin-bottom: 4px; }
+      .masthead-note { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#" aria-label="Selom home">
+        <img class="brand-mark" src="logo.png" alt="" width="38" height="38">
+        <span class="brand-name">Selom</span>
+      </a>
+      <span class="masthead-note">Private family messenger</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Private &middot; Encrypted &middot; Invite-only</p>
+        <div class="hero-grid">
+          <div>
+            <h1>Made for family.<br><span class="gold">Kept private.</span></h1>
+            <p class="hero-lead">Selom is a private messenger for Android, built for twelve people — not the public. Messages, photos, voice, and calls in one calm, secure place.</p>
+          </div>
+          <div class="hero-aside">
+            <p class="hero-aside-label">Current release</p>
+            <p class="hero-version">Version 1.0.5</p>
+            <p class="hero-version-meta">Build 6 &middot; Android 6.0+ &middot; December 4, 2026</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk" download>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Download APK
+              </a>
+              <a class="btn btn-ghost" href="#history">All versions</a>
+            </div>
+            <p class="hero-trust"><span>135.7 MB</span> &middot; Signed release &middot; SHA-256 verified</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="whats-new">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">What&rsquo;s new</p>
+            <h2>Refined, release by release.</h2>
+          </div>
+          <p class="section-note">Version 1.0.5 continues the quiet work of making Selom more reliable, clearer, and more comfortable for everyday family use.</p>
+        </div>
+        <div class="features">
+          <div class="feat"><div class="feat-mark" aria-hidden="true"></div><div><h3>Calls</h3><p>Tap-to-call icons and call screens aligned to the design deck.</p></div></div><div class="feat"><div class="feat-mark" aria-hidden="true"></div><div><h3>Media</h3><p>Media thumbnails in chat and group avatar upload support.</p></div></div><div class="feat"><div class="feat-mark" aria-hidden="true"></div><div><h3>Chat</h3><p>Deleted messages are hidden from the timeline.</p></div></div><div class="feat"><div class="feat-mark" aria-hidden="true"></div><div><h3>Language</h3><p>Amharic app name and key strings polished (ሴሎም).</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Installation</p>
+            <h2>Simple, safe update.</h2>
+          </div>
+          <p class="section-note">Selom is distributed privately. Install the signed APK over your existing app to keep your chats, media, and sign-in.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><p class="step-n">01</p><h3>Download</h3><p>Download the APK for the version you need from the archive below.</p></div>
+          <div class="step"><p class="step-n">02</p><h3>Allow install</h3><p>If Android asks, allow installation from your browser or file manager.</p></div>
+          <div class="step"><p class="step-n">03</p><h3>Install over</h3><p>Install over the existing Selom app. Do not uninstall first.</p></div>
+          <div class="step"><p class="step-n">04</p><h3>Open</h3><p>Open Selom and sign in. Your existing data remains in place.</p></div>
+          <div class="step"><p class="step-n">05</p><h3>Verify</h3><p>Optionally confirm the SHA-256 checksum before installing.</p></div>
+        </div>
+        <div class="note"><strong>Important:</strong> Uninstalling the app can remove local app data. To keep chats and login, always install the new APK over the current one. All releases use the same signing key.</div>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Privacy &amp; trust</p>
+            <h2>Built for twelve, not the world.</h2>
+          </div>
+          <p class="section-note">Selom is designed as a private family space — small by intention, with clear ownership and no public sign-up.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-item"><h3>Invite-only</h3><p>No public registration. Only invited family members can join the circle.</p></div>
+          <div class="trust-item"><h3>Private by design</h3><p>No third-party ad tracking. Your family conversations are not a product.</p></div>
+          <div class="trust-item"><h3>Signed releases</h3><p>Every APK is signed with the Selom release key and published with a SHA-256 checksum.</p></div>
+          <div class="trust-item"><h3>Family scale</h3><p>Made for a small household — focused, dependable, and personal.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="history">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Release archive</p>
+            <h2>Every version, preserved.</h2>
+          </div>
+          <p class="section-note">A complete record of Selom releases. Download any version, review its checksum, and see what changed.</p>
+        </div>
+        <div class="history-list">
+          
+    <details class="release" open id="v1.0.5">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.5</span>
+          <span class="release-build">Build 6</span>
+          <span class="pill pill-latest">Latest</span>
+        </div>
+        <div class="release-right">
+          <span class="release-date">December 4, 2026</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Calls refined to the design deck, media thumbnails in chat, group avatar uploads, and deleted messages hidden from the timeline.</p>
+        <p class="release-desc am">የጥሪ ማያ ገጾች ከዲዛይን ጋር ተስተካክለዋል፣ የሚዲያ ምስሎች በውይይት ውስጥ ይታያሉ፣ የቡድን ፎቶ ማስገባት ተጨምሯል፣ የተሰረዙ መልዕክቶችም ከጊዜ መስመር ተደብቀዋል።</p>
+        <ul class="highlights"><li><span class="hl-k">Calls</span><span class="hl-v">Tap-to-call icons and call screens aligned to the design deck.</span></li><li><span class="hl-k">Media</span><span class="hl-v">Media thumbnails in chat and group avatar upload support.</span></li><li><span class="hl-k">Chat</span><span class="hl-v">Deleted messages are hidden from the timeline.</span></li><li><span class="hl-k">Language</span><span class="hl-v">Amharic app name and key strings polished (ሴሎም).</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.5-6.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">135.7 MB <span class="muted">(142,246,931 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">f6375e1cfce3e471ffbe07396ec6c651fa2a53d400b89c076d99cfb8e1a3f7cc</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.5" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="f6375e1cfce3e471ffbe07396ec6c651fa2a53d400b89c076d99cfb8e1a3f7cc" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="release"  id="v1.0.4">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.4</span>
+          <span class="release-build">Build 5</span>
+          
+        </div>
+        <div class="release-right">
+          <span class="release-date">November 30, 2026</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Stability and security fixes: session refresh, biometric unlock, calling reliability, global search, and navigation polish.</p>
+        <p class="release-desc am">የመረጋጋትና የደህንነት ማሻሻያዎች፡ የክፍለ-ጊዜ እድሳት፣ ባዮሜትሪክ መክፈቻ፣ የጥሪ አስተማማኝነት፣ አጠቃላይ ፍለጋ እና የአሰሳ ማሻሻያዎች።</p>
+        <ul class="highlights"><li><span class="hl-k">Auth &amp; Security</span><span class="hl-v">Session refresh race fixed; biometric permissions; safer session persistence.</span></li><li><span class="hl-k">Calling</span><span class="hl-v">Real-time call signaling, call history badges, busy auto-decline.</span></li><li><span class="hl-k">Search</span><span class="hl-v">Global search with Messages, People, and Media tabs.</span></li><li><span class="hl-k">UI</span><span class="hl-v">Android back navigation fixes, PIN setup fix, EN/AM polish.</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.4-5.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">138.9 MB <span class="muted">(145,609,626 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">9eb0a650e34cb0d77abfd09ee16a3f366b1f32779d1944835c4929cf87b8e2d0</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.4/selom-v1.0.4-5.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.4" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="9eb0a650e34cb0d77abfd09ee16a3f366b1f32779d1944835c4929cf87b8e2d0" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="release"  id="v1.0.3">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.3</span>
+          <span class="release-build">Build 4</span>
+          
+        </div>
+        <div class="release-right">
+          <span class="release-date">November 30, 2026</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Stability and UI fixes before v1.0.4.</p>
+        <p class="release-desc am">ከv1.0.4 በፊት የመረጋጋትና የበይነገጽ ማሻሻያዎች።</p>
+        <ul class="highlights"><li><span class="hl-k">Stability</span><span class="hl-v">Stability and UI fixes prior to v1.0.4.</span></li><li><span class="hl-k">Update</span><span class="hl-v">Install over existing app to preserve chats and login.</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.3-4.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">133.5 MB <span class="muted">(140,004,659 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">1cce7de7ff618f86709c4337b1ee8db7f67b9178f09536efbb1fc3376f5d37d1</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.3/selom-v1.0.3-4.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.3" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="1cce7de7ff618f86709c4337b1ee8db7f67b9178f09536efbb1fc3376f5d37d1" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="release"  id="v1.0.2">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.2</span>
+          <span class="release-build">Build 3</span>
+          
+        </div>
+        <div class="release-right">
+          <span class="release-date">November 30, 2026</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Stability and UI fixes before v1.0.3.</p>
+        <p class="release-desc am">ከv1.0.3 በፊት የመረጋጋትና የበይነገጽ ማሻሻያዎች።</p>
+        <ul class="highlights"><li><span class="hl-k">Stability</span><span class="hl-v">Stability and UI fixes prior to v1.0.3.</span></li><li><span class="hl-k">Update</span><span class="hl-v">Install over existing app to preserve chats and login.</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.2-3.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">133.5 MB <span class="muted">(140,004,127 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">70a3bf948b5c42870317a2da3fc67b5eb7ceb5386b2fc545297f63d7890f8b9b</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.2/selom-v1.0.2-3.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.2" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="70a3bf948b5c42870317a2da3fc67b5eb7ceb5386b2fc545297f63d7890f8b9b" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="release"  id="v1.0.1">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.1</span>
+          <span class="release-build">Build 2</span>
+          
+        </div>
+        <div class="release-right">
+          <span class="release-date">November 30, 2026</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Incremental fixes after the initial beta.</p>
+        <p class="release-desc am">ከመጀመሪያው ቤታ በኋላ ተጨማሪ ማሻሻያዎች።</p>
+        <ul class="highlights"><li><span class="hl-k">Stability</span><span class="hl-v">Incremental fixes after the initial beta.</span></li><li><span class="hl-k">Update</span><span class="hl-v">Install over existing app to preserve chats and login.</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.1-2.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">133.5 MB <span class="muted">(140,004,124 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">cb70ab2a4dc7ced0f977ac97cee2f5a5f6884f046de1afadc31badd3fabf9152</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.1/selom-v1.0.1-2.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.1" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="cb70ab2a4dc7ced0f977ac97cee2f5a5f6884f046de1afadc31badd3fabf9152" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="release"  id="v1.0.0">
+      <summary class="release-sum">
+        <div class="release-left">
+          <span class="release-version">v1.0.0</span>
+          <span class="release-build">Build 1</span>
+          
+        </div>
+        <div class="release-right">
+          <span class="release-date">November 29, 2025</span>
+          <span class="chev" aria-hidden="true"></span>
+        </div>
+      </summary>
+      <div class="release-body">
+        <p class="release-desc">Initial private beta — the first Selom release for the family.</p>
+        <p class="release-desc am">የመጀመሪያ የግል ቤታ — ለቤተሰቡ የመጀመሪያው የሴሎም ልቀት።</p>
+        <ul class="highlights"><li><span class="hl-k">Initial beta</span><span class="hl-v">First Selom release for private family messaging.</span></li><li><span class="hl-k">Install</span><span class="hl-v">Sideload APK on Android; install over future builds to keep data.</span></li></ul>
+        <div class="release-meta">
+          <div class="meta"><span class="meta-k">File</span><span class="meta-v mono">selom-v1.0.0-1.apk</span></div>
+          <div class="meta"><span class="meta-k">Size</span><span class="meta-v">133.5 MB <span class="muted">(139,987,512 bytes)</span></span></div>
+          <div class="meta"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">35dbe55d304cf29b5c860e545e3aa7b54e1d665b3402cab1059ca8a4c39e79c5</span></div>
+        </div>
+        <div class="release-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.0/selom-v1.0.0-1.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.0" target="_blank" rel="noopener">Release notes</a>
+          <button class="btn btn-ghost btn-sm copy" data-sha="35dbe55d304cf29b5c860e545e3aa7b54e1d665b3402cab1059ca8a4c39e79c5" type="button">Copy SHA-256</button>
+        </div>
+      </div>
+    </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="manifest">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">For the app</p>
+            <h2>Update manifest.</h2>
+          </div>
+          <p class="section-note">The Selom app checks this manifest to know when a new release is available.</p>
+        </div>
+        <div class="manifest-card">
+          <p>The live manifest is served at <code>/update.json</code> with its checksum at <code>/update.json.sha256</code>. It contains the latest version, download URL, SHA-256, size, and bilingual release notes.</p>
+          <a class="btn btn-ghost btn-sm" href="/update.json">View update.json</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="amharic">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-label">በአማርኛ</p>
+            <h2>ለቤተሰብ የተሰራ።</h2>
+          </div>
+          <p class="section-note">ሴሎም ለአንድሮይድ የተሰራ የግል የቤተሰብ መልዕክተኛ ነው። መልዕክቶች፣ ፎቶዎች፣ ድምጽ እና ጥሪዎች — ሁሉም በአንድ ጸጥ ባለ ደህንነቱ የተጠበቀ ቦታ።</p>
+        </div>
+        <div class="note" style="margin-top:0">
+          <strong>ሴሎም v1.0.5:</strong> የጥሪ ማያ ገጾች ከዲዛይን ጋር ተስተካክለዋል፣ የሚዲያ ምስሎች በውይይት ውስጥ ይታያሉ፣ የቡድን ፎቶ ማስገባት ተጨምሯል፣ የተሰረዙ መልዕክቶችም ከጊዜ መስመር ተደብቀዋል።
+          <br><br>
+          አዲሱን APK ከቀድሞው መተግበሪያ በላይ ይጫኑ — ውይይቶችዎ፣ ሚዲያዎችዎ እና መግቢያዎ እንዳሉ ይቆያሉ። መጀመሪያ ማስወገድ አያስፈልግም።
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">
+          <img src="logo.png" alt="" width="22" height="22">
+          <span>Selom</span>
+        </div>
+        <p class="footer-copy">&copy; 2026 Selom. Private by design.<br>Built for twelve people, not the public.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/solomon54/Selom-updates" target="_blank" rel="noopener">GitHub Releases</a>
+        <a href="https://github.com/solomon54/Selom" target="_blank" rel="noopener">Source</a>
+        <a href="/update.json">Update manifest</a>
+        <a href="#main">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.copy[data-sha]');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener('click', function () {
+          var btn = this;
+          var sha = btn.getAttribute('data-sha') || '';
+          if (!sha || !navigator.clipboard) return;
+          navigator.clipboard.writeText(sha).then(function () {
+            var old = btn.textContent;
+            btn.textContent = 'Copied';
+            setTimeout(function () { btn.textContent = old; }, 1400);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
