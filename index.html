@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Download Selom, the private invite-only family messenger for Android. Full version history and verified releases.">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#0a0f1a">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
   <title>Selom — Private Family Messenger</title>
@@ -26,9 +26,6 @@
       --primary-light: #22c55e;
       --accent: #38bdf8;
       --accent-light: #7dd3fc;
-      --warning: #f59e0b;
-      --danger: #ef4444;
-      --success: #10b981;
       --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px; --radius-xl: 24px;
       --shadow: 0 4px 6px -1px rgba(0,0,0,0.3), 0 2px 4px -2px rgba(0,0,0,0.3);
       --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.4), 0 4px 6px -4px rgba(0,0,0,0.4);
@@ -46,27 +43,33 @@
     .brand img{width:44px;height:44px;border-radius:10px;object-fit:contain}
     .brand-name{font-size:1.5rem;font-weight:800;letter-spacing:-0.02em}
     .brand-tag{font-size:.82rem;color:var(--text-muted)}
-    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
-    .nav-links a{color:var(--text-secondary);font-size:.9rem;font-weight:500}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+    .nav-links a{color:var(--text-secondary);font-size:.9rem;font-weight:500;display:inline-flex;align-items:center;gap:8px}
     .nav-links a:hover{color:var(--text);text-decoration:none}
+    .nav-links .ico svg{width:16px;height:16px}
     .hero{padding:56px 0 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
     .badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.2);border-radius:999px;color:var(--primary-light);font-size:.82rem;font-weight:600;margin-bottom:20px}
-    .badge-dot{width:8px;height:8px;border-radius:50%;background:var(--primary-light);box-shadow:0 0 0 4px rgba(34,197,94,.12)}
+    .badge .ico svg{width:16px;height:16px;display:block}
     h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.1;letter-spacing:-0.03em;margin-bottom:18px}
     h1 .accent{color:var(--accent-light)}
     .lead{font-size:1.08rem;color:var(--text-secondary);max-width:640px;margin-bottom:28px}
     .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
     .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:var(--radius-md);font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease}
     .btn:hover{text-decoration:none;transform:translateY(-1px)}
+    .btn svg{width:18px;height:18px;flex:0 0 auto}
     .btn-primary{background:var(--primary);color:#fff;border-color:var(--primary)}
     .btn-primary:hover{background:var(--primary-hover);color:#fff}
     .btn-secondary{background:var(--panel);color:var(--text);border-color:var(--border)}
     .btn-secondary:hover{background:var(--panel-hover);border-color:var(--border-hover);color:var(--text)}
     .btn-sm{padding:10px 16px;font-size:.85rem}
+    .btn-sm svg{width:16px;height:16px}
     .hero-meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--text-muted);font-size:.88rem}
+    .hero-meta .meta-item{display:inline-flex;align-items:center;gap:8px}
+    .hero-meta .ico svg{width:16px;height:16px;color:var(--accent-light)}
     .hero-meta strong{color:var(--text-secondary);font-weight:600}
     .hero-card{background:linear-gradient(180deg, rgba(56,189,248,.08), rgba(22,101,52,.08));border:1px solid var(--border);border-radius:var(--radius-xl);padding:28px;box-shadow:var(--shadow-lg)}
-    .hero-card .label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px}
+    .hero-card .label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+    .hero-card .label .ico svg{width:14px;height:14px;color:var(--primary-light)}
     .hero-card .version{font-size:2rem;font-weight:800;margin-bottom:6px}
     .hero-card .sub{color:var(--text-secondary);margin-bottom:20px}
     .hero-card .mini{display:grid;gap:10px}
@@ -81,11 +84,13 @@
     .section-desc{color:var(--text-secondary);max-width:700px}
     .grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
     .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow)}
-    .feat-icon{width:36px;height:36px;border-radius:10px;background:rgba(56,189,248,.12);color:var(--accent-light);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+    .feat-icon{width:42px;height:42px;border-radius:12px;background:rgba(56,189,248,.12);color:var(--accent-light);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+    .feat-icon svg{width:22px;height:22px;display:block}
     .feat h3{font-size:1rem;margin-bottom:8px}
     .feat p{color:var(--text-secondary);font-size:.92rem}
     .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-    .step-num{width:34px;height:34px;border-radius:999px;background:rgba(34,197,94,.14);color:var(--primary-light);display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px}
+    .step-num{width:36px;height:36px;border-radius:999px;background:rgba(34,197,94,.14);color:var(--primary-light);display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px}
+    .step-num svg{width:18px;height:18px}
     .step h3{font-size:1rem;margin-bottom:8px}
     .step p{color:var(--text-secondary);font-size:.92rem}
     .history-list{display:flex;flex-direction:column;gap:14px}
@@ -115,7 +120,8 @@
     .muted{color:var(--text-muted)}
     .release-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
     .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-    .trust h3{margin-bottom:8px;font-size:1rem}
+    .trust h3{margin-bottom:8px;font-size:1rem;display:flex;align-items:center;gap:10px}
+    .trust h3 .ico svg{width:20px;height:20px;color:var(--primary-light)}
     .trust p{color:var(--text-secondary);font-size:.92rem}
     .footer{padding:36px 0 24px;margin-top:24px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
     .footer p{color:var(--text-muted);font-size:.9rem}
@@ -136,30 +142,30 @@
         </div>
       </a>
       <div class="nav-links">
-        <a href="#whats-new">What's new</a>
-        <a href="#history">Version history</a>
-        <a href="#install">Install</a>
+        <a href="#whats-new"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></svg></span>What's new</a>
+        <a href="#history"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg></span>Version history</a>
+        <a href="#install"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg></span>Install</a>
         <a href="https://github.com/solomon54/Selom-updates" target="_blank" rel="noopener">GitHub</a>
       </div>
     </nav>
 
     <section class="hero">
       <div>
-        <div class="badge"><span class="badge-dot" aria-hidden="true"></span>Private &amp; Secure</div>
+        <div class="badge"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg></span>Private &amp; Secure</div>
         <h1>Selom <span class="accent">v1.0.6</span></h1>
         <p class="lead">A private, invite-only family messenger for Android. Built for twelve people, not the public. Messages, photos, calls, and video — all in one secure place.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk" download>Download APK (94.7 MB)</a>
-          <a class="btn btn-secondary" href="#history">See all versions</a>
+          <a class="btn btn-primary" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk" download><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 10-.66-.38l-1.86 3.23A9.2 9.2 0 0012 8.2a9.2 9.2 0 00-4.92.95L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A7.72 7.72 0 003.5 15.5v.25c0 .69.56 1.25 1.25 1.25h14.5c.69 0 1.25-.56 1.25-1.25v-.25a7.72 7.72 0 00-2.9-6.02zM8.5 13.25a.88.88 0 110-1.75.88.88 0 010 1.75zm7 0a.88.88 0 110-1.75.88.88 0 010 1.75zM7 17.75h1.5V21c0 .55.45 1 1 1s1-.45 1-1v-3.25h3V21c0 .55.45 1 1 1s1-.45 1-1v-3.25H17v-5.5H7v5.5zM2.5 12c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1zm19 0c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1z"/></svg>Download APK (94.7 MB)</a>
+          <a class="btn btn-secondary" href="#history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5"/><path d="M12 7v5l3 2"/></svg>See all versions</a>
         </div>
         <div class="hero-meta">
-          <div><strong>Version</strong> 1.0.6</div>
-          <div><strong>Build</strong> 7</div>
-          <div><strong>Android</strong> 6.0+</div>
+          <div class="meta-item"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 10-.66-.38l-1.86 3.23A9.2 9.2 0 0012 8.2a9.2 9.2 0 00-4.92.95L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A7.72 7.72 0 003.5 15.5v.25c0 .69.56 1.25 1.25 1.25h14.5c.69 0 1.25-.56 1.25-1.25v-.25a7.72 7.72 0 00-2.9-6.02zM8.5 13.25a.88.88 0 110-1.75.88.88 0 010 1.75zm7 0a.88.88 0 110-1.75.88.88 0 010 1.75zM7 17.75h1.5V21c0 .55.45 1 1 1s1-.45 1-1v-3.25h3V21c0 .55.45 1 1 1s1-.45 1-1v-3.25H17v-5.5H7v5.5zM2.5 12c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1zm19 0c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1z"/></svg></span><strong>Android</strong> 6.0+</div>
+          <div class="meta-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><strong>Build</strong> 7</div>
+          <div class="meta-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg></span><strong>Signed</strong> SHA-256</div>
         </div>
       </div>
       <aside class="hero-card">
-        <div class="label">Latest release</div>
+        <div class="label"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 10-.66-.38l-1.86 3.23A9.2 9.2 0 0012 8.2a9.2 9.2 0 00-4.92.95L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A7.72 7.72 0 003.5 15.5v.25c0 .69.56 1.25 1.25 1.25h14.5c.69 0 1.25-.56 1.25-1.25v-.25a7.72 7.72 0 00-2.9-6.02zM8.5 13.25a.88.88 0 110-1.75.88.88 0 010 1.75zm7 0a.88.88 0 110-1.75.88.88 0 010 1.75zM7 17.75h1.5V21c0 .55.45 1 1 1s1-.45 1-1v-3.25h3V21c0 .55.45 1 1 1s1-.45 1-1v-3.25H17v-5.5H7v5.5zM2.5 12c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1zm19 0c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1z"/></svg></span>Latest release</div>
         <div class="version">v1.0.6</div>
         <div class="sub">In-app update installation fixed, plus Q&amp;A attachments, room options, rich composer, and call/chat polish.</div>
         <div class="mini">
@@ -178,7 +184,7 @@
         <p class="section-desc">In-app update installation fixed, plus Q&amp;A attachments, room options, rich composer, and call/chat polish.</p>
       </div>
       <div class="grid-4">
-        <div class="card feat"><div class="feat-icon" aria-hidden="true">1</div><div><h3>In-app update fix</h3><p>Install now works after download (FileProvider + install-permission flow).</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true">2</div><div><h3>Q&amp;A attachments</h3><p>Attach files to questions and answers; answer attachments stay hidden until reveal.</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true">3</div><div><h3>Chat polish</h3><p>Room options, rich composer, multi-select, and call-history bubbles.</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true">4</div><div><h3>Stability</h3><p>Call and message UI refinements across rooms and settings.</p></div></div>
+        <div class="card feat"><div class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.66 5.66L3 18l3 3 6.04-6.04a4 4 0 005.66-5.66l-3 3-2.7-2.7 3-3z"/></svg></div><div><h3>In-app update fix</h3><p>Install now works after download (FileProvider + install-permission flow).</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.5l-8.49 8.49a5 5 0 01-7.07-7.07l8.49-8.49a3.5 3.5 0 014.95 4.95l-8.49 8.49a2 2 0 01-2.83-2.83l7.78-7.78"/></svg></div><div><h3>Q&amp;A attachments</h3><p>Attach files to questions and answers; answer attachments stay hidden until reveal.</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><div><h3>Chat polish</h3><p>Room options, rich composer, multi-select, and call-history bubbles.</p></div></div><div class="card feat"><div class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></svg></div><div><h3>Stability</h3><p>Call and message UI refinements across rooms and settings.</p></div></div>
       </div>
     </section>
 
@@ -189,10 +195,10 @@
         <p class="section-desc">Install the signed APK over your existing Selom app to keep chats and login. Do not uninstall first.</p>
       </div>
       <div class="steps">
-        <div class="card step"><div class="step-num">1</div><h3>Download</h3><p>Download the APK for the version you need from the history below.</p></div>
-        <div class="card step"><div class="step-num">2</div><h3>Allow install</h3><p>If Android asks, allow installation from your browser or file manager.</p></div>
-        <div class="card step"><div class="step-num">3</div><h3>Install over</h3><p>Install over the existing Selom app. Your data stays in place.</p></div>
-        <div class="card step"><div class="step-num">4</div><h3>Open Selom</h3><p>Open the app and sign in. Verify the checksum if you want extra confidence.</p></div>
+        <div class="card step"><div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg></div><h3>Download</h3><p>Download the APK for the version you need from the history below.</p></div>
+        <div class="card step"><div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg></div><h3>Allow install</h3><p>If Android asks, allow installation from your browser or file manager.</p></div>
+        <div class="card step"><div class="step-num"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 10-.66-.38l-1.86 3.23A9.2 9.2 0 0012 8.2a9.2 9.2 0 00-4.92.95L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A7.72 7.72 0 003.5 15.5v.25c0 .69.56 1.25 1.25 1.25h14.5c.69 0 1.25-.56 1.25-1.25v-.25a7.72 7.72 0 00-2.9-6.02zM8.5 13.25a.88.88 0 110-1.75.88.88 0 010 1.75zm7 0a.88.88 0 110-1.75.88.88 0 010 1.75zM7 17.75h1.5V21c0 .55.45 1 1 1s1-.45 1-1v-3.25h3V21c0 .55.45 1 1 1s1-.45 1-1v-3.25H17v-5.5H7v5.5zM2.5 12c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1zm19 0c-.55 0-1 .45-1 1v4.5c0 .55.45 1 1 1s1-.45 1-1V13c0-.55-.45-1-1-1z"/></svg></div><h3>Install over</h3><p>Install over the existing Selom app. Your data stays in place.</p></div>
+        <div class="card step"><div class="step-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Open Selom</h3><p>Open the app and sign in. Verify the checksum if you want extra confidence.</p></div>
       </div>
     </section>
 
@@ -203,9 +209,9 @@
         <p class="section-desc">Selom is made for a small family circle — invite-only, signed releases, and no public sign-up.</p>
       </div>
       <div class="trust">
-        <div class="card"><h3>Invite-only</h3><p>Only invited family members can join. No public registration.</p></div>
-        <div class="card"><h3>Signed &amp; verified</h3><p>Every release is signed with the same key and published with a SHA-256 checksum.</p></div>
-        <div class="card"><h3>Family-first</h3><p>Built for real family communication, not ads or public feeds.</p></div>
+        <div class="card"><h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/></svg></span>Invite-only</h3><p>Only invited family members can join. No public registration.</p></div>
+        <div class="card"><h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-5"/></svg></span>Signed &amp; verified</h3><p>Every release is signed with the same key and published with a SHA-256 checksum.</p></div>
+        <div class="card"><h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span>Family-first</h3><p>Built for real family communication, not ads or public feeds.</p></div>
       </div>
     </section>
 
@@ -231,12 +237,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">f46adba4d2f50d679e195b846e548779579445327143b0ca7c1c69de81969cd0</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="f46adba4d2f50d679e195b846e548779579445327143b0ca7c1c69de81969cd0" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.5">
+</details>
+<details class="release" id="v1.0.5">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.5</span><span class="release-build">Build 6</span></div>
     <div class="release-right"><span class="release-date">December 4, 2026</span><span class="chev" aria-hidden="true"></span></div>
@@ -251,12 +258,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">f6375e1cfce3e471ffbe07396ec6c651fa2a53d400b89c076d99cfb8e1a3f7cc</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.5" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="f6375e1cfce3e471ffbe07396ec6c651fa2a53d400b89c076d99cfb8e1a3f7cc" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.4">
+</details>
+<details class="release" id="v1.0.4">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.4</span><span class="release-build">Build 5</span></div>
     <div class="release-right"><span class="release-date">November 30, 2026</span><span class="chev" aria-hidden="true"></span></div>
@@ -271,12 +279,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">9eb0a650e34cb0d77abfd09ee16a3f366b1f32779d1944835c4929cf87b8e2d0</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.4/selom-v1.0.4-5.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.4/selom-v1.0.4-5.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.4" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="9eb0a650e34cb0d77abfd09ee16a3f366b1f32779d1944835c4929cf87b8e2d0" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.3">
+</details>
+<details class="release" id="v1.0.3">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.3</span><span class="release-build">Build 4</span></div>
     <div class="release-right"><span class="release-date">November 30, 2026</span><span class="chev" aria-hidden="true"></span></div>
@@ -291,12 +300,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">1cce7de7ff618f86709c4337b1ee8db7f67b9178f09536efbb1fc3376f5d37d1</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.3/selom-v1.0.3-4.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.3/selom-v1.0.3-4.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.3" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="1cce7de7ff618f86709c4337b1ee8db7f67b9178f09536efbb1fc3376f5d37d1" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.2">
+</details>
+<details class="release" id="v1.0.2">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.2</span><span class="release-build">Build 3</span></div>
     <div class="release-right"><span class="release-date">November 30, 2026</span><span class="chev" aria-hidden="true"></span></div>
@@ -311,12 +321,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">70a3bf948b5c42870317a2da3fc67b5eb7ceb5386b2fc545297f63d7890f8b9b</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.2/selom-v1.0.2-3.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.2/selom-v1.0.2-3.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.2" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="70a3bf948b5c42870317a2da3fc67b5eb7ceb5386b2fc545297f63d7890f8b9b" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.1">
+</details>
+<details class="release" id="v1.0.1">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.1</span><span class="release-build">Build 2</span></div>
     <div class="release-right"><span class="release-date">November 30, 2026</span><span class="chev" aria-hidden="true"></span></div>
@@ -331,12 +342,13 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">cb70ab2a4dc7ced0f977ac97cee2f5a5f6884f046de1afadc31badd3fabf9152</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.1/selom-v1.0.1-2.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.1/selom-v1.0.1-2.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.1" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="cb70ab2a4dc7ced0f977ac97cee2f5a5f6884f046de1afadc31badd3fabf9152" type="button">Copy SHA-256</button>
     </div>
   </div>
-</details>\n<details class="release" id="v1.0.0">
+</details>
+<details class="release" id="v1.0.0">
   <summary class="release-sum">
     <div class="release-left"><span class="release-version">v1.0.0</span><span class="release-build">Build 1</span></div>
     <div class="release-right"><span class="release-date">November 29, 2025</span><span class="chev" aria-hidden="true"></span></div>
@@ -351,7 +363,7 @@
       <div class="meta-wide"><span class="meta-k">SHA-256</span><span class="meta-v mono sha">35dbe55d304cf29b5c860e545e3aa7b54e1d665b3402cab1059ca8a4c39e79c5</span></div>
     </div>
     <div class="release-actions">
-      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.0/selom-v1.0.0-1.apk" download>Download APK</a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/download/v1.0.0/selom-v1.0.0-1.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v1a1 1 0 001 1h12a1 1 0 001-1v-1"/></svg>Download APK</a>
       <a class="btn btn-secondary btn-sm" href="https://github.com/solomon54/Selom-updates/releases/tag/v1.0.0" target="_blank" rel="noopener">Release notes</a>
       <button class="btn btn-secondary btn-sm copy" data-sha="35dbe55d304cf29b5c860e545e3aa7b54e1d665b3402cab1059ca8a4c39e79c5" type="button">Copy SHA-256</button>
     </div>
