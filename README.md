@@ -40,18 +40,18 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.0.8** (build 9) |
+| Version | **1.0.9** (build 10) |
 | Date | December 5, 2026 |
-| APK | [`selom-v1.0.8-9.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.8/selom-v1.0.8-9.apk) |
-| SHA-256 | `917d18ce24f9199c1e9d6f90634453b0b57c1fe7a8a714c45c84440e663189ef` |
-| Size | 99,711,311 bytes (~95.1 MB) |
+| APK | [`selom-v1.0.9-10.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.9/selom-v1.0.9-10.apk) |
+| SHA-256 | `c87c52c1ec2ac593b7c809c60af0ff9393473e77b3b4c10f9a0d82b14b452c9b` |
+| Size | 99,777,042 bytes (~95.2 MB) |
 
-### What's new in v1.0.8
+### What's new in v1.0.9
 
-- **Offline call stability** — No connect/disconnect flicker in airplane mode; cached call history and member search work offline.
-- **Audio vs video calls** — Audio-only calls use the dedicated audio UI; video calls refined.
-- **Ongoing group calls** — Join an ongoing group call and use the return-to-call banner.
-- **Ringtones** — Bundled offline ringtone for incoming calls and ringback for outgoing calls.
+- **Q&A reveal & visibility** — After reveal everyone sees answers and the correct one; question owner can answer; Q&A attachments render inline.
+- **Unseen Q&A badge** — Local-only unseen marker (clears when viewed/answered) for reliable offline badge behavior.
+- **Offline media & composer** — Inline/offline image bubbles, on-disk media cache, richer composer formatting, top-app connectivity strip.
+- **Call fixes** — Stale Join button gated, better ringtone/ringback routing, and lock-screen/background incoming call handling.
 
 ## Version Archive
 
@@ -59,7 +59,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.0.8** *(latest)* | 9 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.8/selom-v1.0.8-9.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.8) |
+| **v1.0.9** *(latest)* | 10 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.9/selom-v1.0.9-10.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.9) |
+| v1.0.8 | 9 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.8/selom-v1.0.8-9.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.8) |
 | v1.0.7 | 8 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.7/selom-v1.0.7-8.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.7) |
 | v1.0.6 | 7 | Dec 4, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6) | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6) |
 | v1.0.5 | 6 | Dec 4, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.5) |

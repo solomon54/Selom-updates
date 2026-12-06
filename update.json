@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.8",
-  "build_number": 9,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.8/selom-v1.0.8-9.apk",
-  "sha256": "917d18ce24f9199c1e9d6f90634453b0b57c1fe7a8a714c45c84440e663189ef",
-  "size_bytes": 99711311,
+  "version": "1.0.9",
+  "build_number": 10,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.9/selom-v1.0.9-10.apk",
+  "sha256": "c87c52c1ec2ac593b7c809c60af0ff9393473e77b3b4c10f9a0d82b14b452c9b",
+  "size_bytes": 99777042,
   "notes": {
-    "en": "Selom 1.0.8: Offline call fixes (no flicker), cached call history, separate audio/video calls, join ongoing group calls, return-to-call banner, and bundled ringtone/ringback tones.",
-    "am": "ሴሎም 1.0.8፡ ከመስመር ውጭ የጥሪ ማሻሻያዎች (መብለጭለጭ የለም)፣ የተቀመጠ የጥሪ ታሪክ፣ የድምጽ/ቪዲዮ ጥሪ መለያየት፣ በሂደት ላይ ያለ የቡድን ጥሪ መቀላቀል፣ ወደ ጥሪ መመለሻ ባነር እና የተካተቱ የጥሪ ድምፆች።"
+    "en": "Selom 1.0.9: Q&A reveal for everyone, unseen Q&A badge, inline/offline media, richer composer, and call/lock-screen fixes.",
+    "am": "ሴሎም 1.0.9፡ የጥያቄ/መልስ መግለጫ ለሁሉም፣ ያልታየ የጥያቄ/መልስ ምልክት፣ በመስመር ውስጥ/ከመስመር ውጭ ሚዲያ፣ የበለጸገ ማቀናበሪያ እና የጥሪ/የመቆለፊያ ማያ ማሻሻያዎች።"
   }
 }
