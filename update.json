@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.6",
-  "build_number": 7,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk",
-  "sha256": "f46adba4d2f50d679e195b846e548779579445327143b0ca7c1c69de81969cd0",
-  "size_bytes": 99302060,
+  "version": "1.0.7",
+  "build_number": 8,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.7/selom-v1.0.7-8.apk",
+  "sha256": "3a19c4cbfa51a56466e0585620d8674da7e7eb0f3c61e5c0a03eb4cc441f2ca7",
+  "size_bytes": 99433238,
   "notes": {
-    "en": "Selom 1.0.6: In-app update install fixed, plus Q&A attachments, room options, rich composer, and call/chat polish.",
-    "am": "ሴሎም 1.0.6፡ በመተግበሪያው ውስጥ የማዘመን ጭነት ተስተካክሏል፣ ከዚህ በተጨማሪ የጥያቄና መልስ አባሪዎች፣ የክፍል አማራጮች፣ የበለጸገ መልዕክት ማቀናበሪያ እና የጥሪ/ውይይት ማሻሻያዎች።"
+    "en": "Selom 1.0.7: Offline-first improvements (avatars, Q&A attachments, durable sends/reads), room unread/jump-to-latest and full-size media, plus a refreshed sign-in landing.",
+    "am": "ሴሎም 1.0.7፡ ከመስመር ውጭ የሚሰሩ ማሻሻያዎች (አምሳያዎች፣ የጥያቄ/መልስ አባሪዎች፣ የሚቆዩ መልዕክቶች/ንባቦች)፣ ያልተነበበ ምልክት/ወደ ታች መዝለል እና ሙሉ መጠን ሚዲያ፣ እንዲሁም የታደሰ የመግቢያ ገጽ።"
   }
 }

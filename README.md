@@ -40,18 +40,18 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.0.6** (build 7) |
-| Date | December 4, 2026 |
-| APK | [`selom-v1.0.6-7.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) |
-| SHA-256 | `f46adba4d2f50d679e195b846e548779579445327143b0ca7c1c69de81969cd0` |
-| Size | 99,302,060 bytes (~94.7 MB) |
+| Version | **1.0.7** (build 8) |
+| Date | December 5, 2026 |
+| APK | [`selom-v1.0.7-8.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.7/selom-v1.0.7-8.apk) |
+| SHA-256 | `3a19c4cbfa51a56466e0585620d8674da7e7eb0f3c61e5c0a03eb4cc441f2ca7` |
+| Size | 99,433,238 bytes (~94.8 MB) |
 
-### What's new in v1.0.6
+### What's new in v1.0.7
 
-- **Updates** — In-app update installation fixed (FileProvider path + install permission flow).
-- **Q&A** — File attachments on questions and answers; answer attachments stay hidden until reveal.
-- **Chat** — Room options, rich composer, multi-select, call-history bubbles.
-- **Polish** — Call and message UI refinements across rooms and settings.
+- **Offline-first** — Avatars cached offline, durable message actions, staged media/voice uploads, and read updates that survive offline.
+- **Room & media** — Unread anchor/jump-to-latest, full-size image bubbles with offline fallback, and forward keeps media kind.
+- **Auth landing** — Refreshed sign-in landing and a clear “Ask your family admin” forgot-password dialog.
+- **Polish** — Room flicker fixes, live composer preview, and Q&A attachment improvements.
 
 ## Version Archive
 
@@ -59,7 +59,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.0.6** *(latest)* | 7 | Dec 4, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6) |
+| **v1.0.7** *(latest)* | 8 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.7/selom-v1.0.7-8.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.7) |
+| v1.0.6 | 7 | Dec 4, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6) | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.6/selom-v1.0.6-7.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.6) |
 | v1.0.5 | 6 | Dec 4, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.5/selom-v1.0.5-6.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.5) |
 | v1.0.4 | 5 | Nov 30, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.4/selom-v1.0.4-5.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.4) |
 | v1.0.3 | 4 | Nov 30, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.3/selom-v1.0.3-4.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.3) |
