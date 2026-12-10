@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.10",
-  "build_number": 11,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.10/selom-v1.0.10-11.apk",
-  "sha256": "1c0f085c24d47e4498b8997987b1e295595a837a2b09df87b2877ae89511f691",
-  "size_bytes": 151757659,
+  "version": "1.0.11",
+  "build_number": 12,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.11/selom-v1.0.11-12.apk",
+  "sha256": "3468fc9969ef0a59b0871a3abd415d0dd122891c8d064b57e0d6ae6a30750386",
+  "size_bytes": 109163744,
   "notes": {
-    "en": "New Selom identity and full-size app icon, opening animation plays once in full, notifications show the sender name and photo, and stability fixes (app/room open, offline after background, rich text, ringtone, DM/call photos).",
-    "am": "አዲስ የሰሎም መለያ እና ሙሉ የመተግበሪያ አይኮን፣ የመክፈቻ አኒሜሽን አንድ ጊዜ በሙሉ ይጫወታል፣ ማሳወቂያዎች የላኪውን ስም እና ፎቶ ያሳያሉ፣ እንዲሁም የመረጋጋት ማሻሻያዎች (መተግበሪያ/ክፍል መክፈት፣ ከበስተጀርባ መመለስ፣ የጽሑፍ አቀራረብ፣ የደወል ድምጽ፣ የግል/ጥሪ ፎቶዎች)።"
+    "en": "Inline Q&A editing and answer moderation, notifications and calls stay reliable while the app is locked, a battery-optimization shortcut, the full-screen opening animation with tap to skip, and a cleaner app icon.",
+    "am": "በውስጥ የQ&A ማሻሻያ እና የመልስ አስተዳደር፣ መተግበሪያው ተቆልፎ ሳለ ማሳወቂያዎች እና ጥሪዎች አስተማማኝ ሆነው ይቆያሉ፣ የባትሪ ማሻሻያ አቋራጭ፣ ሙሉ ማያ የመክፈቻ አኒሜሽን (መንካት ይዘልላል) እና የተሻሻለ የመተግበሪያ አይኮን።"
   }
 }
