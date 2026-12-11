@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.15",
-  "build_number": 16,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.15/selom-v1.0.15-16.apk",
-  "sha256": "33210686146273add8c273746879207b3b2c04c282e19cdd78eb9cb4129c58a3",
-  "size_bytes": 109294891,
+  "version": "1.0.16",
+  "build_number": 17,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk",
+  "sha256": "21aead6bfe6205719bfd1123d2ee3ba95da784522d20b52363e9aceaf6ded5c5",
+  "size_bytes": 109294944,
   "notes": {
-    "en": "Media attachments no longer hide the composer, the composer stays pinned above the keyboard, and presence updates are smoother.",
-    "am": "ሚዲያ አባሪዎች አቀነባባሪውን ከዓይን አያጠፉም፣ አቀነባባሪው ከቁልፍ ሰሌዳ በላይ ተለጥፎ ይቆያል፣ የመስመር ላይ ሁኔታም ተሻሽሏል።"
+    "en": "The opening animation plays again after each update (and can be replayed in Settings), the update screen is always available in Account, and the connection stays up while your internet is working.",
+    "am": "የመክፈቻ ምስሉ ከየትኛውም ዝማኔ በኋላ እንደገና ይታያል (በቅንብሮችም እንደገና ማየት ይችላሉ)፣ የዝማኔ ገጹ ሁልጊዜ በመለያ ውስጥ ይገኛል፣ እንዲሁም ኢንተርኔትዎ እስካለ ድረስ ግንኙነቱ ይቆያል።"
   }
 }
