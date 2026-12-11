@@ -40,19 +40,18 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.0.13** (build 14) |
+| Version | **1.0.14** (build 15) |
 | Date | December 11, 2026 |
-| APK | [`selom-v1.0.13-14.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.13/selom-v1.0.13-14.apk) |
-| SHA-256 | `7deb6ce61ee7b3d5e9d8b648db941c690ba49a4f135b032005c488be46167be8` |
-| Size | 109,294,909 bytes (~104.2 MB) |
+| APK | [`selom-v1.0.14-15.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.14/selom-v1.0.14-15.apk) |
+| SHA-256 | `fa184873208c16dee4a1de2616b4d90d8a19692eba79e62dc478ea84cbbb9ded` |
+| Size | 109,294,890 bytes (~104.2 MB) |
 
-### What's new in v1.0.13
+### What's new in v1.0.14
 
-- **Live presence & typing** — Real Online / Last seen, online counts in the family room, and typing rows that name who is typing.
-- **Seen state** — Own bubbles show read ticks and "Seen by N"; read cursors survive restarts and never move backwards.
-- **Reaction names** — Each reaction chip lists who reacted.
-- **Session resume** — Returns to where you were after idle/lock; drafts survive restarts; lock only with a PIN.
-- **Composer & reconnect** — Enter inserts a newline, the tray handles several files with previews/caption, and the socket reconnects after idle.
+- **Media tray fixed** — Selecting a photo or file keeps the preview tray, caption and Send button visible; the composer no longer disappears.
+- **Composer stays pinned** — The composer sits above the keyboard and is not clipped by the tray, banners or upload progress.
+- **Presence polish** — Online and typing updates only refresh the room when a status actually changes.
+- **Smoother reconnect** — Leaving and returning reconnects promptly without a false offline state.
 
 ## Version Archive
 
@@ -60,7 +59,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.0.13** *(latest)* | 14 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.13/selom-v1.0.13-14.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.13) |
+| **v1.0.14** *(latest)* | 15 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.14/selom-v1.0.14-15.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.14) |
+| v1.0.13 | 14 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.13/selom-v1.0.13-14.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.13) |
 | v1.0.11 | 12 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.11/selom-v1.0.11-12.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.11) |
 | v1.0.10 | 11 | Dec 10, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.10/selom-v1.0.10-11.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.10) |
 | v1.0.9 | 10 | Dec 5, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.9/selom-v1.0.9-10.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.9) |

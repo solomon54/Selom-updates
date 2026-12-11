@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.13",
-  "build_number": 14,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.13/selom-v1.0.13-14.apk",
-  "sha256": "7deb6ce61ee7b3d5e9d8b648db941c690ba49a4f135b032005c488be46167be8",
-  "size_bytes": 109294909,
+  "version": "1.0.14",
+  "build_number": 15,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.14/selom-v1.0.14-15.apk",
+  "sha256": "fa184873208c16dee4a1de2616b4d90d8a19692eba79e62dc478ea84cbbb9ded",
+  "size_bytes": 109294890,
   "notes": {
-    "en": "Named typing and live online presence, Seen counts with durable read cursors, reaction names, session resume with drafts, composer newline, and reconnect after idle.",
-    "am": "የተጠቃሚ ስሞች ያሉት መተየቢያ እና የቀጥታ መስመር ላይ ሁኔታ፣ የታዩ ቁጥር ከተቆለፈ የንባብ መዝገብ ጋር፣ የስሜት ገላጭ ስሞች፣ ክፍለ ጊዜ መቀጠል ከረቂቆች ጋር፣ በአቀነባባሪው አዲስ መስመር እና ከእረፍት በኋላ እንደገና መገናኘት።"
+    "en": "Media attachments no longer hide the composer after picking a photo or file, the composer stays pinned above the keyboard, and presence updates are smoother.",
+    "am": "ሚዲያ አባሪዎች ፎቶ ወይም ፋይል ከመረጡ በኋላ አቀነባባሪው ከዓይን አይጠፋም፣ አቀነባባሪው ከቁልፍ ሰሌዳ በላይ ተለጥፎ ይቆያል፣ የመስመር ላይ ሁኔታ ማሻሻያዎችም ተደርገዋል።"
   }
 }
