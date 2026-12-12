@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.0.16",
-  "build_number": 17,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk",
-  "sha256": "21aead6bfe6205719bfd1123d2ee3ba95da784522d20b52363e9aceaf6ded5c5",
-  "size_bytes": 109294944,
+  "version": "1.1.0",
+  "build_number": 18,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk",
+  "sha256": "5cce34ee0a78ccd5655d0bc9ab756a66fa4b0730937ee3420922a447f6b58af0",
+  "size_bytes": 151877568,
   "notes": {
-    "en": "The opening animation plays again after each update (and can be replayed in Settings), the update screen is always available in Account, and the connection stays up while your internet is working.",
-    "am": "የመክፈቻ ምስሉ ከየትኛውም ዝማኔ በኋላ እንደገና ይታያል (በቅንብሮችም እንደገና ማየት ይችላሉ)፣ የዝማኔ ገጹ ሁልጊዜ በመለያ ውስጥ ይገኛል፣ እንዲሁም ኢንተርኔትዎ እስካለ ድረስ ግንኙነቱ ይቆያል።"
+    "en": "The opening now plays on every fresh app open, and the app asks for your PIN after it is cleared from recents or closed while locked. Background and resume keep your chosen lock timeout.",
+    "am": "የመክፈቻ ምስሉ አሁን በየአዲሱ የመተግበሪያ ክፍት ጊዜ ይታያል፣ መተግበሪያው ከቅርብ ጊዜ ዝርዝር ሲወገድ ወይም ተቆልፎ ሲዘጋ የ6 አሃዝ ፒንዎን ይጠይቃል። መተግበሪያውን ለጊዜው ለቀው ሲመለሱ የመቆለፊያ ጊዜዎ እንደተመረጠው ይቀጥላል።"
   }
 }

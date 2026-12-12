@@ -40,18 +40,19 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.0.16** (build 17) |
-| Date | December 11, 2026 |
-| APK | [`selom-v1.0.16-17.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk) |
-| SHA-256 | `21aead6bfe6205719bfd1123d2ee3ba95da784522d20b52363e9aceaf6ded5c5` |
-| Size | 109,294,944 bytes (~104.2 MB) |
+| Version | **1.1.0** (build 18) |
+| Date | December 12, 2026 |
+| APK | [`selom-v1.1.0-18.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) |
+| SHA-256 | `5cce34ee0a78ccd5655d0bc9ab756a66fa4b0730937ee3420922a447f6b58af0` |
+| Size | 151,877,568 bytes (~144.8 MB) |
 
-### What's new in v1.0.16
+### What's new in v1.1.0
 
-- **Opening restored** — The opening animation plays once per installed build, and App preferences has a “Replay opening” row.
-- **Updates always found** — Account always shows the update entry, even when you are already up to date.
-- **Stable connection** — The app warms a sleeping server, reconnects immediately on Wi‑Fi/mobile changes, and waits before showing “Reconnecting”.
-- **No 15-minute drop** — A healthy socket is no longer closed at access-token expiry; revocation is still checked every 30 seconds.
+- **Opening on every open** — The silent opening animation plays on every fresh app open, not just once after an update. Resume does not replay it.
+- **Replay still available** — Settings → App preferences keeps the “Replay opening” row.
+- **Durable app lock** — With a PIN set, a fresh session always asks for it, including after clearing the app from recents or closing it while the PIN screen is showing.
+- **Resume unchanged** — The chosen timeout still governs background/resume inside a running app; “Never” only disables resume locking.
+- **Version line moves to 1.1.x** — v1.0.16 remains the final 1.0.x build; install over it and your data and PIN are kept.
 
 ## Version Archive
 
@@ -59,7 +60,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.0.16** *(latest)* | 17 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.16) |
+| **v1.1.0** *(latest)* | 18 | Dec 12, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.0) |
+| v1.0.16 | 17 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.16) |
 | v1.0.15 | 16 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.15/selom-v1.0.15-16.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.15) |
 | v1.0.14 | 15 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.14/selom-v1.0.14-15.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.14) |
 | v1.0.13 | 14 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.13/selom-v1.0.13-14.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.13) |
