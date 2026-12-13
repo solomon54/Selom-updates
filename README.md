@@ -40,21 +40,20 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.1.1** (build 19) |
+| Version | **1.1.2** (build 20) |
 | Date | December 13, 2026 |
-| APK | [`selom-v1.1.1-19.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk) |
-| SHA-256 | `280dc3288072a98ee66552830dd2c6b4875fb338920f7cec29ecae1c7ea5d7ef` |
-| Size | 109,294,944 bytes (~104.2 MB) |
+| APK | [`selom-v1.1.2-20.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.1.2/selom-v1.1.2-20.apk) |
+| SHA-256 | `d2b866425068533746279171d7e2cc913b8bc0dec22da6cd7c140f9352b2de85` |
+| Size | 109,295,034 bytes (~104.2 MB) |
 
-### What's new in v1.1.1
+### What's new in v1.1.2
 
-- **Exact message navigation** — A reply quote or a pinned “Go to message” now lands on the exact original message, however far away it is.
-- **Pinned list labels** — Pinned messages show the real sender name, a media label and the Ethiopian date.
-- **Cleaner direct messages** — Incoming 1:1 bubbles no longer show a “?” avatar; groups keep sender identity.
-- **Call bubbles select** — Long-press a call bubble to select it instead of starting a call; taps toggle selection while selecting.
-- **Media previews in the chat list** — The last photo, video, voice note or file is shown instead of “Messages will appear here”.
-- **Ethiopian 12-hour time** — Every timestamp uses the Ethiopian clock (UTC+3) with AM/PM, consistently.
-- **Faster reconnection** — Longer server warm-up and a shorter socket connect timeout shorten the “Reconnecting” window after the app wakes.
+- **A real writing space** - The composer takes the full width and grows with your draft up to most of the screen; the buttons live inside it.
+- **Rich text while you write** - Bold, italic, strike, code, quotes, bullets and numbers render directly. No Markdown symbols are ever shown.
+- **Links embed on the word** - Select a word, paste the URL once in the dialog, and only the word shows as the live link.
+- **40 one-tap reactions** - The long-press reaction strip scrolls through 40 emoji instead of 6.
+- **Relative last seen** - Yesterday, last week or the date instead of a bare clock time.
+- **No deleted-message previews** - A deleted message no longer appears as the chat-list preview; the previous message shows instead.
 
 ## Version Archive
 
@@ -62,7 +61,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.1.1** *(latest)* | 19 | Dec 13, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.1) |
+| **v1.1.2** *(latest)* | 20 | Dec 13, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.2/selom-v1.1.2-20.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.2) |
+| v1.1.1 | 19 | Dec 13, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.1) |
 | v1.1.0 | 18 | Dec 12, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.0) |
 | v1.0.16 | 17 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.16) |
 | v1.0.15 | 16 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.15/selom-v1.0.15-16.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.15) |
