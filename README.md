@@ -40,19 +40,21 @@ This repository is the public release mirror for **Selom** — a private, invite
 
 | Field | Value |
 |---|---|
-| Version | **1.1.0** (build 18) |
-| Date | December 12, 2026 |
-| APK | [`selom-v1.1.0-18.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) |
-| SHA-256 | `5cce34ee0a78ccd5655d0bc9ab756a66fa4b0730937ee3420922a447f6b58af0` |
-| Size | 151,877,568 bytes (~144.8 MB) |
+| Version | **1.1.1** (build 19) |
+| Date | December 13, 2026 |
+| APK | [`selom-v1.1.1-19.apk`](https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk) |
+| SHA-256 | `280dc3288072a98ee66552830dd2c6b4875fb338920f7cec29ecae1c7ea5d7ef` |
+| Size | 109,294,944 bytes (~104.2 MB) |
 
-### What's new in v1.1.0
+### What's new in v1.1.1
 
-- **Opening on every open** — The silent opening animation plays on every fresh app open, not just once after an update. Resume does not replay it.
-- **Replay still available** — Settings → App preferences keeps the “Replay opening” row.
-- **Durable app lock** — With a PIN set, a fresh session always asks for it, including after clearing the app from recents or closing it while the PIN screen is showing.
-- **Resume unchanged** — The chosen timeout still governs background/resume inside a running app; “Never” only disables resume locking.
-- **Version line moves to 1.1.x** — v1.0.16 remains the final 1.0.x build; install over it and your data and PIN are kept.
+- **Exact message navigation** — A reply quote or a pinned “Go to message” now lands on the exact original message, however far away it is.
+- **Pinned list labels** — Pinned messages show the real sender name, a media label and the Ethiopian date.
+- **Cleaner direct messages** — Incoming 1:1 bubbles no longer show a “?” avatar; groups keep sender identity.
+- **Call bubbles select** — Long-press a call bubble to select it instead of starting a call; taps toggle selection while selecting.
+- **Media previews in the chat list** — The last photo, video, voice note or file is shown instead of “Messages will appear here”.
+- **Ethiopian 12-hour time** — Every timestamp uses the Ethiopian clock (UTC+3) with AM/PM, consistently.
+- **Faster reconnection** — Longer server warm-up and a shorter socket connect timeout shorten the “Reconnecting” window after the app wakes.
 
 ## Version Archive
 
@@ -60,7 +62,8 @@ Every release is preserved with its APK, checksum, and release notes.
 
 | Version | Build | Date | Download |
 |---|---:|---|---|
-| **v1.1.0** *(latest)* | 18 | Dec 12, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.0) |
+| **v1.1.1** *(latest)* | 19 | Dec 13, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.1) |
+| v1.1.0 | 18 | Dec 12, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.1.0) |
 | v1.0.16 | 17 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.16/selom-v1.0.16-17.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.16) |
 | v1.0.15 | 16 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.15/selom-v1.0.15-16.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.15) |
 | v1.0.14 | 15 | Dec 11, 2026 | [APK](https://github.com/solomon54/Selom-updates/releases/download/v1.0.14/selom-v1.0.14-15.apk) · [Notes](https://github.com/solomon54/Selom-updates/releases/tag/v1.0.14) |

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.1.0",
-  "build_number": 18,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.0/selom-v1.1.0-18.apk",
-  "sha256": "5cce34ee0a78ccd5655d0bc9ab756a66fa4b0730937ee3420922a447f6b58af0",
-  "size_bytes": 151877568,
+  "version": "1.1.1",
+  "build_number": 19,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.1/selom-v1.1.1-19.apk",
+  "sha256": "280dc3288072a98ee66552830dd2c6b4875fb338920f7cec29ecae1c7ea5d7ef",
+  "size_bytes": 109294944,
   "notes": {
-    "en": "The opening now plays on every fresh app open, and the app asks for your PIN after it is cleared from recents or closed while locked. Background and resume keep your chosen lock timeout.",
-    "am": "የመክፈቻ ምስሉ አሁን በየአዲሱ የመተግበሪያ ክፍት ጊዜ ይታያል፣ መተግበሪያው ከቅርብ ጊዜ ዝርዝር ሲወገድ ወይም ተቆልፎ ሲዘጋ የ6 አሃዝ ፒንዎን ይጠይቃል። መተግበሪያውን ለጊዜው ለቀው ሲመለሱ የመቆለፊያ ጊዜዎ እንደተመረጠው ይቀጥላል።"
+    "en": "Exact reply and pinned-message navigation, no stray avatar in direct messages, call bubbles that select instead of calling, media previews in the chat list, Ethiopian 12-hour times, and faster reconnection after the app wakes.",
+    "am": "ትክክለኛ የመልስና የተሰካ መልእክት አሰሳ፣ በቀጥታ ውይይት ውስጥ ያለ አላስፈላጊ አቫታር፣ የጥሪ መልእክቶች ከመደወል ይልቅ ምርጫ፣ በውይይት ዝርዝር የሚዲያ ቅድመ እይታ፣ የኢትዮጵያ 12 ሰዓት ጊዜ እና ፈጣን ዳግም ግንኙነት።"
   }
 }
