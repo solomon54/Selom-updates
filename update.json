@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.1.2",
-  "build_number": 20,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.2/selom-v1.1.2-20.apk",
-  "sha256": "d2b866425068533746279171d7e2cc913b8bc0dec22da6cd7c140f9352b2de85",
-  "size_bytes": 109295034,
+  "version": "1.1.4",
+  "build_number": 22,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.4/selom-v1.1.4-22.apk",
+  "sha256": "5ba77b203e75e51a7023a90193d626adc4be844277c0dbd5e324729daeb1bf91",
+  "size_bytes": 154588451,
   "notes": {
-    "en": "A real writing space, rich text while you write (no Markdown symbols), links embedded on the selected word, 40 one-tap reactions, relative last-seen labels and no deleted-message previews.",
-    "am": "እውነተኛ የጽሑፍ ቦታ፣ በጽሑፍ ጊዜ በቀጥታ የሚታይ ቅርጽ (ያለ የማርክዳውን ምልክቶች)፣ በተመረጠው ቃል ላይ የሚያያዙ አገናኞች፣ 40 የአንድ ንክኪ ምላሾች፣ አንጻራዊ የመጨረሻ መታየት ምልክቶች እና የተሰረዙ መልእክቶች በውይይት ዝርዝር አይታዩም።"
+    "en": "Call history now shows the other person on every call - who called you or whom you called - instead of your own avatar.",
+    "am": "የጥሪ ታሪክ አሁን በእያንዳንዱ ጥሪ ሌላውን ሰው ያሳያል - ማን እንደደወለልዎ ወይም ማንን እንደደወሉ - በራስዎ ፎቶ ምትክ።"
   }
 }
