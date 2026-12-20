@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.1.4",
-  "build_number": 22,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.4/selom-v1.1.4-22.apk",
-  "sha256": "5ba77b203e75e51a7023a90193d626adc4be844277c0dbd5e324729daeb1bf91",
-  "size_bytes": 154588451,
+  "version": "1.1.5",
+  "build_number": 23,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.5/selom-v1.1.5-23.apk",
+  "sha256": "d5546790c42fc237b4e57d1aab14c91a41d7a0208e2c154e306446a0bee17b95",
+  "size_bytes": 111285263,
   "notes": {
-    "en": "Call history now shows the other person on every call - who called you or whom you called - instead of your own avatar.",
-    "am": "የጥሪ ታሪክ አሁን በእያንዳንዱ ጥሪ ሌላውን ሰው ያሳያል - ማን እንደደወለልዎ ወይም ማንን እንደደወሉ - በራስዎ ፎቶ ምትክ።"
+    "en": "Q&A file-type icons, 2000-character answers (the old 280 cap is lifted), the in-app attachment opener, real Ethiopian calendar dates, named typing and presence, Seen receipts, session resume with drafts, and composer/update-badge polish.",
+    "am": "የQ&A ፋይል አይኮኖች፣ 2000 ፊደል የመልስ ገደብ (የቀድሞው 280 ገደብ ተነስቷል)፣ በውስጥ የተያያዥ መክፈቻ፣ እውነተኛ የኢትዮጵያ ዘመን አቆጣጠር፣ ስም ያለው መተየቢያ እና መስመር ላይ ሁኔታ፣ የታዩ ምልክት፣ ክፍለ ጊዜ መቀጠል ከረቂቆች ጋር፣ እና የአቀነባባሪ/የዝማኔ ምልክት ማሻሻያ።"
   }
 }
