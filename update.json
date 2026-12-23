@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "version": "1.1.5",
-  "build_number": 23,
-  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.5/selom-v1.1.5-23.apk",
-  "sha256": "d5546790c42fc237b4e57d1aab14c91a41d7a0208e2c154e306446a0bee17b95",
-  "size_bytes": 111285263,
+  "version": "1.1.6",
+  "build_number": 24,
+  "apk_url": "https://github.com/solomon54/Selom-updates/releases/download/v1.1.6/selom-v1.1.6-24.apk",
+  "sha256": "a209e39d117d204253edf4191e27d7bf3b0bb80ab5fe89771dcd345282ce9f45",
+  "size_bytes": 111416894,
   "notes": {
-    "en": "Q&A file-type icons, 2000-character answers (the old 280 cap is lifted), the in-app attachment opener, real Ethiopian calendar dates, named typing and presence, Seen receipts, session resume with drafts, and composer/update-badge polish.",
-    "am": "የQ&A ፋይል አይኮኖች፣ 2000 ፊደል የመልስ ገደብ (የቀድሞው 280 ገደብ ተነስቷል)፣ በውስጥ የተያያዥ መክፈቻ፣ እውነተኛ የኢትዮጵያ ዘመን አቆጣጠር፣ ስም ያለው መተየቢያ እና መስመር ላይ ሁኔታ፣ የታዩ ምልክት፣ ክፍለ ጊዜ መቀጠል ከረቂቆች ጋር፣ እና የአቀነባባሪ/የዝማኔ ምልክት ማሻሻያ።"
+    "en": "The family library in a living Files hub, inline links and coloured file icons, manual media downloads, sender-aware notifications, a fully Ethiopian calendar, and a socket that survives the lock.",
+    "am": "የቤተሰብ ቤተ-መጽሐፍት በሚንቀሳቀስ የፋይሎች ገጽ፣ በውስጥ የሚከፈቱ አገናኞች እና ባለቀለም የፋይል አይኮኖች፣ በእጅ የሚወርዱ ሚዲያዎች፣ የላኪ ፎቶ የሚያሳዩ ማሳወቂያዎች፣ ሙሉ የኢትዮጵያ ዘመን አቆጣጠር እና በመቆለፊያ የማይቋረጥ ግንኙነት።"
   }
 }
